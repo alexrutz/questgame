@@ -1,0 +1,23 @@
+:root { color-scheme: dark; font-family: "Josefin Sans", sans-serif; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #2a3350; color: #fff3dc; }
+canvas { position: fixed; inset: 0; display: block; touch-action: none; }
+#start {
+  position: fixed; inset: 0; padding: clamp(24px, 6vw, 88px); overflow-y: auto;
+  display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
+  background: linear-gradient(90deg, rgb(20 26 48 / .86), rgb(20 26 48 / .45) 55%, transparent);
+}
+#start[hidden], button[hidden] { display: none; }
+h1 { margin: 0; font-size: clamp(3rem, 9vw, 7rem); line-height: 1; letter-spacing: -.02em; }
+p { max-width: 34ch; margin: 16px 0 0; font-size: 1.3rem; line-height: 1.45; font-weight: 600; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+button {
+  font: 700 1.25rem/1 "Josefin Sans", sans-serif; padding: 20px 30px 16px; cursor: pointer;
+  color: #fff3dc; background: rgb(20 26 48 / .55); border: 2px solid #fff3dc; border-radius: 6px;
+}
+button.primary { color: #241a2c; background: #ffc766; border-color: #ffc766; }
+button:hover { background: rgb(60 70 110 / .8); }
+button.primary:hover { background: #ffd992; }
+button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+button:disabled { opacity: .6; cursor: wait; }
+#status { font-size: 1.05rem; min-height: 1.5em; }
